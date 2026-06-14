@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Mahnoor 💖</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + Lato (body) + Dancing Script (romantic accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Dancing+Script:wght@500;700&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       CURSOR GLOW (follows mouse)
+  ============================================================ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ============================================================
+       AUDIO ELEMENT (background romantic music)
+       Using a royalty-free ambient track via CDN
+  ============================================================ -->
+  <audio id="bgMusic" loop>
+    <!-- Using a gentle piano piece from a public domain source -->
+    <source src="perfect.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Mute / Unmute button — fixed on screen -->
+  <button class="music-btn" id="musicBtn" aria-label="Toggle music">
+    <span id="musicIcon">🎵</span>
+  </button>
+
+  <!-- ============================================================
+       OPENING / SPLASH SCREEN
+  ============================================================ -->
+  <section class="splash" id="splash">
+
+    <!-- Animated starfield canvas -->
+    <canvas class="stars-canvas" id="starsCanvas"></canvas>
+
+    <!-- Floating petals -->
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <div class="splash-content">
+      <p class="splash-eyebrow">A message just for you…</p>
+      <h1 class="splash-title">Mahnoor</h1>
+      <p class="splash-sub">Something beautiful is waiting for you</p>
+      <button class="splash-btn" id="splashBtn">
+        Click here, my love <span class="heart-pulse">💖</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MAIN WEBSITE (hidden until splash is dismissed)
+  ============================================================ -->
+  <main class="main-site" id="mainSite">
+
+    <!-- Particle canvas (floating hearts) -->
+    <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+
+    <!-- ── 1. HERO SECTION ─────────────────────────────────── -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <p class="eyebrow reveal">15th June · Your Special Day</p>
+        <h1 class="hero-title reveal">
+          Happy Birthday,<br />
+          <em>My Love Mahnoor</em>
+          <span class="title-heart">💖</span>
+        </h1>
+        <!-- Typing effect target -->
+        <p class="hero-typed reveal" id="typedText"></p>
+        <a href="#message" class="scroll-cta reveal">Read my letter ↓</a>
+      </div>
+      <!-- Decorative orbs -->
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </section>
+
+    <!-- ── 2. LOVE MESSAGE SECTION ─────────────────────────── -->
+    <section class="love-message" id="message">
+      <div class="container">
+        <span class="section-label">A Letter From My Heart</span>
+        <h2 class="section-title reveal">To the girl who changed everything…</h2>
+
+        <div class="letter-card reveal">
+          <p>
+Hello madam jii… 💖  
+I hope aap theek hon gi, smiling as always…  
+Aaj ka din kafee special hai — aur honestly, meri life ka sab se khoobsurat din bhi.
+</p>
+
+<p>
+Aaj sirf aap ka birthday nahi hai…  
+Aaj woh din hai jab duniya ko aap jaisa khoobsurat insaan mila tha.  
+Aur mujhe… meri sab se pyaari cheez 💫
+</p>
+
+<p>
+Main shayad hamesha perfect words na dhoond paun…  
+Lekin itna zaroor keh sakta hoon ke aap meri life ka woh hissa ho jo har cheez ko better bana deta hai.  
+Aap ka hona hi kaafi hai meri duniya ko complete karne ke liye.
+</p>
+
+<p>
+Aap hasti ho to sab kuch acha lagta hai…  
+Aap naraz ho jao to sab kuch adhoora lagta hai.  
+Itni si baat hai — meri khushi aap se hi shuru hoti hai aur aap pe hi khatam 💖
+</p>
+
+<p>
+Dua hai ke Allah aap ko hamesha khush rakhe…  
+Har wo cheez aap ko mile jo aap ka dil chahta hai…  
+Aur aap ki zindagi hamesha pyar, sukoon aur muskurahat se bhari rahe 🤲✨
+</p>
+
+<p>
+Aur haan… aaj ke din ek promise bhi hai 💫  
+Main hamesha aap ke sath rehne ki koshish karunga — har khushi mein, har mushkil mein.
+</p>
+
+<p>
+So… get ready madam jii 😌💖  
+Aaj ka din sirf aap ke naam hai…
+</p>
+
+<h2 style="text-align:center; color:#ff4d88;">
+🎉 Happy Birthday, My Love Mahnoor 💖 🎂
+</h2>
+
+<p style="text-align:center;">
+May your day be filled with love, laughter, and endless happiness 💕✨  
+Because you deserve nothing less than the best 💖
+</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 3. MEMORY GALLERY ───────────────────────────────── -->
+    <section class="gallery-section" id="gallery">
+  <div class="container">
+    <span class="section-label">Our Memories</span>
+    <h2 class="section-title reveal">Moments I'll keep forever</h2>
+
+    <div class="gallery-grid">
+      
+      <div class="gallery-item reveal" style="--i:1">
+        <div class="gallery-img" style="background-image: url('pic3.png'); background-size: cover; background-position: center;">
+          <span class="gallery-caption">you're smile 🌸</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" style="--i:2">
+        <div class="gallery-img" style="background-image: url('pic6.png'); background-size: cover; background-position: center;">
+          <span class="gallery-caption">The laugh I love 💜</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" style="--i:3">
+        <div class="gallery-img" style="background-image: url('pic5.png'); background-size: cover; background-position: center;">
+          <span class="gallery-caption">Stuck in my mind 💭💗</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" style="--i:4">
+        <div class="gallery-img" style="background-image: url('pic1.png'); background-size: cover; background-position: center;">
+          <span class="gallery-caption">Every little moment 💕</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" style="--i:5">
+        <div class="gallery-img" style="background-image: url('pic4.png'); background-size: cover; background-position: center;">
+          <span class="gallery-caption">You, in my thoughts 🌷</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" style="--i:6">
+        <div class="gallery-img" style="background-image: url('pic2.png'); background-size: cover; background-position: center;">
+          <span class="gallery-caption">Always & forever 💖</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- ── 4. REASONS SECTION ──────────────────────────────── -->
+    <section class="reasons-section" id="reasons">
+      <div class="container">
+        <span class="section-label">Just because</span>
+        <h2 class="section-title reveal">Reasons why I love you ❤️</h2>
+
+        <div class="reasons-grid">
+          <div class="reason-card reveal" style="--i:1">
+            <div class="reason-icon">✨</div>
+            <h3>Your Light</h3>
+            <p>You bring brightness into every room without even trying. Being near you feels like standing in sunshine.</p>
+          </div>
+          <div class="reason-card reveal" style="--i:2">
+            <div class="reason-icon">💜</div>
+            <h3>Your Heart</h3>
+            <p>Your capacity to love and care for others is unlike anything I have ever seen. You give so freely.</p>
+          </div>
+          <div class="reason-card reveal" style="--i:3">
+            <div class="reason-icon">🌸</div>
+            <h3>Your Grace</h3>
+            <p>The way you handle life — its chaos, its beauty, its heartbreak — with quiet elegance leaves me in awe.</p>
+          </div>
+          <div class="reason-card reveal" style="--i:4">
+            <div class="reason-icon">😂</div>
+            <h3>Your Laughter</h3>
+            <p>That laugh. The one that starts from your eyes. It is the most genuinely joyful sound in my world.</p>
+          </div>
+          <div class="reason-card reveal" style="--i:5">
+            <div class="reason-icon">🌙</div>
+            <h3>Your Depth</h3>
+            <p>You think deeply, feel deeply, and love deeply. There are whole oceans inside you that I want to explore.</p>
+          </div>
+          <div class="reason-card reveal" style="--i:6">
+            <div class="reason-icon">💖</div>
+            <h3>Simply You</h3>
+            <p>I don't need a reason. The fact that you exist and are you — that alone is enough to love you endlessly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 5. COUNTDOWN SECTION ────────────────────────────── -->
+    <section class="countdown-section" id="countdown">
+      <div class="container">
+        <span class="section-label">Your special day</span>
+        <h2 class="section-title reveal" id="countdownHeading">Time until your birthday…</h2>
+
+        <div class="countdown-grid reveal" id="countdownGrid">
+          <div class="countdown-box">
+            <span class="countdown-num" id="cdDays">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="cdHours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="cdMins">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="cdSecs">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <p class="countdown-sub reveal" id="countdownSub">Every second brings us closer to celebrating you 🎂</p>
+      </div>
+      <!-- Glow ring decoration -->
+      <div class="glow-ring"></div>
+    </section>
+
+    <!-- ── 6. SURPRISE BUTTON SECTION ─────────────────────── -->
+    <section class="surprise-section" id="surprise">
+      <div class="container">
+        <span class="section-label">One last thing…</span>
+        <h2 class="section-title reveal">I have something for you 🎁</h2>
+        <p class="surprise-hint reveal">Close your eyes, take a breath, and press the button.</p>
+        <button class="surprise-btn reveal" id="surpriseBtn">
+          Open your surprise 🎁
+        </button>
+      </div>
+    </section>
+
+    <!-- ── SURPRISE POPUP ──────────────────────────────────── -->
+    <div class="popup-overlay" id="popupOverlay">
+      <div class="popup-box" id="popupBox">
+        <div class="popup-hearts" id="popupHearts"></div>
+        <h2 class="popup-title">You are my forever 💖</h2>
+        <p class="popup-msg">
+          You are the most special person in my life.<br />
+          Every day I love you more than the day before,<br />
+          and forever will never be long enough.<br /><br />
+          <strong>I love you, Mahnoor. Always. 💖</strong>
+        </p>
+        <button class="popup-close" id="popupClose">Close ✕</button>
+      </div>
+    </div>
+
+    <!-- ── 7. FINAL / CLOSING SECTION ─────────────────────── -->
+    <section class="final-section" id="final">
+      <!-- Floating hearts generated by JS -->
+      <div class="float-hearts" id="floatHearts"></div>
+
+      <div class="container">
+        <h2 class="final-title reveal">Happy Birthday, my love 🌸</h2>
+        <p class="final-sub reveal">
+          May this year bring you everything your heart has ever wished for —
+          and may you always know how deeply, completely, endlessly you are loved.
+        </p>
+        <p class="final-sign reveal">With all of my heart, today and always 💖</p>
+
+        <div class="final-divider reveal">✦ ✦ ✦</div>
+      </div>
+    </section>
+
+  </main><!-- /.main-site -->
+
+  <script src="script.js"></script>
+</body>
+</html>
